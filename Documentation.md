@@ -1,1 +1,0 @@
-This is the documentation for the framework. This page will be updated with the engine and will contain documentation regarding the engine and information on how to use it.
